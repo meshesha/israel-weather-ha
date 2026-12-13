@@ -1,0 +1,12 @@
+{
+  "domain": "ims_weather",
+  "name": "IMS Israel Weather",
+  "codeowners": ["@meshesha"],
+  "config_flow": true,
+  "documentation": "https://github.com/meshesha/israel-weather-ha",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/meshesha/israel-weather-ha/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

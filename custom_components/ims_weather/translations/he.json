@@ -1,0 +1,28 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "בחירת תחנת השירות המטאורולוגי",
+        "description": "בחרו את תחנת השירות המטאורולוגי הקרובה אליכם. הנתונים מתעדכנים כל 10 דקות.",
+        "data": { "station": "תחנה" }
+      }
+    },
+    "error": { "cannot_connect": "לא ניתן להוריד את רשימת התחנות מהשירות המטאורולוגי. נסו שוב מאוחר יותר." },
+    "abort": { "already_configured": "התחנה הזו כבר מוגדרת." }
+  },
+  "entity": {
+    "sensor": {
+      "temperature": { "name": "טמפרטורה" },
+      "humidity": { "name": "לחות" },
+      "pressure": { "name": "לחץ אוויר" },
+      "wind_speed": { "name": "מהירות רוח" },
+      "wind_gust": { "name": "משב רוח" },
+      "wind_direction": { "name": "כיוון רוח" },
+      "rain_10min": { "name": "גשם (10 דקות)" },
+      "rain_last_hour": { "name": "גשם (שעה אחרונה)" },
+      "ground_temperature": { "name": "טמפרטורת קרקע" },
+      "global_radiation": { "name": "קרינת שמש" },
+      "observation_time": { "name": "זמן מדידה" }
+    }
+  }
+}

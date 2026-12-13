@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RealTimeData>
+  <HebrewVariablesNames>
+    <TD>טמפרטורה</TD>
+    <RH>לחות יחסית</RH>
+  </HebrewVariablesNames>
+  <Observation>
+    <stn_name>BET DAGAN</stn_name><stn_num>54</stn_num><time_obs>2026-12-08T00:20:00</time_obs><BP>1013.3</BP><DiffR/><Grad/><NIP/><RH>87</RH><Rain>1.5</Rain><STDwd>18.2</STDwd><TD>10.7</TD><TDmax>11.6</TDmax><TDmin>11.5</TDmin><TG>10.7</TG><Time>101</Time><WD>334</WD><WDmax>357</WDmax><WS>2.9</WS><WS1mm>4.1</WS1mm><WSmax>5.3</WSmax><Ws10mm>4.1</Ws10mm>
+  </Observation>
+  <Observation>
+    <stn_name>BET DAGAN</stn_name><stn_num>54</stn_num><time_obs>2026-12-08T00:30:00</time_obs><BP>1013.3</BP><DiffR/><Grad/><NIP/><RH>87</RH><Rain>2.0</Rain><STDwd>18.2</STDwd><TD>10.8</TD><TDmax>11.6</TDmax><TDmin>11.5</TDmin><TG>10.7</TG><Time>101</Time><WD>334</WD><WDmax>357</WDmax><WS>2.9</WS><WS1mm>4.1</WS1mm><WSmax>5.3</WSmax><Ws10mm>4.1</Ws10mm>
+  </Observation>
+  <Observation>
+    <stn_name>BET DAGAN</stn_name><stn_num>54</stn_num><time_obs>2026-12-08T00:40:00</time_obs><BP>1013.3</BP><DiffR/><Grad/><NIP/><RH>87</RH><Rain>1.6</Rain><STDwd>18.2</STDwd><TD>11.0</TD><TDmax>11.6</TDmax><TDmin>11.5</TDmin><TG>10.7</TG><Time>101</Time><WD>334</WD><WDmax>357</WDmax><WS>2.9</WS><WS1mm>4.1</WS1mm><WSmax>5.3</WSmax><Ws10mm>4.1</Ws10mm>
+  </Observation>
+  <Observation>
+    <stn_name>BET DAGAN</stn_name><stn_num>54</stn_num><time_obs>2026-12-08T00:50:00</time_obs><BP>1013.3</BP><DiffR/><Grad/><NIP/><RH>87</RH><Rain>1.0</Rain><STDwd>18.2</STDwd><TD>11.2</TD><TDmax>11.6</TDmax><TDmin>11.5</TDmin><TG>10.7</TG><Time>101</Time><WD>334</WD><WDmax>357</WDmax><WS>2.9</WS><WS1mm>4.1</WS1mm><WSmax>5.3</WSmax><Ws10mm>4.1</Ws10mm>
+  </Observation>
+  <Observation>
+    <stn_name>BET DAGAN</stn_name><stn_num>54</stn_num><time_obs>2026-12-08T01:00:00</time_obs><BP>1013.3</BP><DiffR/><Grad/><NIP/><RH>87</RH><Rain>1.0</Rain><STDwd>18.2</STDwd><TD>11.3</TD><TDmax>11.6</TDmax><TDmin>11.5</TDmin><TG>10.7</TG><Time>101</Time><WD>334</WD><WDmax>357</WDmax><WS>2.9</WS><WS1mm>4.1</WS1mm><WSmax>5.3</WSmax><Ws10mm>4.1</Ws10mm>
+  </Observation>
+  <Observation>
+    <stn_name>BET DAGAN</stn_name><stn_num>54</stn_num><time_obs>2026-12-08T01:10:00</time_obs><BP>1013.3</BP><DiffR/><Grad/><NIP/><RH>87</RH><Rain>0.1</Rain><STDwd>18.2</STDwd><TD>11.5</TD><TDmax>11.6</TDmax><TDmin>11.5</TDmin><TG>10.7</TG><Time>101</Time><WD>334</WD><WDmax>357</WDmax><WS>2.9</WS><WS1mm>4.1</WS1mm><WSmax>5.3</WSmax><Ws10mm>4.1</Ws10mm>
+  </Observation>
+  <Observation>
+    <stn_name>ELAT</stn_name><stn_num>60</stn_num><time_obs>2026-12-08T01:10:00</time_obs><BP/><DiffR/><Grad/><NIP/><RH>30</RH><Rain>0</Rain><STDwd/><TD>20.1</TD><TDmax/><TDmin/><TG/><Time/><WD/><WDmax/><WS>1.0</WS><WS1mm/><WSmax/><Ws10mm>0</Ws10mm>
+  </Observation>
+  <Observation>
+    <stn_name>TEST EMPTY</stn_name><stn_num>99</stn_num><time_obs>2026-12-08T01:10:00</time_obs><BP/><DiffR/><Grad/><NIP/><RH/><Rain/><STDwd/><TD/><TDmax/><TDmin/><TG/><Time/><WD/><WDmax/><WS/><WS1mm/><WSmax/><Ws10mm/>
+  </Observation>
+</RealTimeData>

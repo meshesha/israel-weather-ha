@@ -1,0 +1,28 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choose an IMS station",
+        "description": "Pick the Israel Meteorological Service station closest to you. Data updates every 10 minutes.",
+        "data": { "station": "Station" }
+      }
+    },
+    "error": { "cannot_connect": "Could not download the station list from IMS. Try again later." },
+    "abort": { "already_configured": "This station is already set up." }
+  },
+  "entity": {
+    "sensor": {
+      "temperature": { "name": "Temperature" },
+      "humidity": { "name": "Humidity" },
+      "pressure": { "name": "Pressure" },
+      "wind_speed": { "name": "Wind speed" },
+      "wind_gust": { "name": "Wind gust" },
+      "wind_direction": { "name": "Wind direction" },
+      "rain_10min": { "name": "Rain (10 min)" },
+      "rain_last_hour": { "name": "Rain (last hour)" },
+      "ground_temperature": { "name": "Ground temperature" },
+      "global_radiation": { "name": "Solar radiation" },
+      "observation_time": { "name": "Observation time" }
+    }
+  }
+}
