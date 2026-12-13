@@ -40,7 +40,18 @@ The weather entity has no forecast.
 
 ## Installation
 
-### HACS
+### Home Assistant Marketplace (2026.11 and newer)
+
+HACS no longer runs on Home Assistant 2026.11+. Use the built-in Marketplace instead:
+
+1. Go to **Settings → Marketplace** (admin only). Connect GitHub when asked.
+2. In the upper-right corner select **Add from link**.
+3. Enter `meshesha/israel-weather-ha` and select **Add**. If asked for a type, choose **Integration**.
+4. Select the repository, then **Install**, and restart Home Assistant when prompted.
+
+Updates appear under **Settings → Updates**.
+
+### HACS (Home Assistant 2026.10 and older)
 
 1. In HACS, open the menu ⋮ → **Custom repositories**.
 2. Add `https://github.com/meshesha/israel-weather-ha` with type **Integration**.
